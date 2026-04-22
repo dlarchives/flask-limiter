@@ -3,7 +3,7 @@ pytest
 pytest-cov
 mock
 coverage
-hiro>0.1.6
+hiro>=1.1.1
 ordereddict
 flask-restful
 redis
